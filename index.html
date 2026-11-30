@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Serif+Display:ital@0;1&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bone:#ECEBE5;--ink:#141310;--accent:#E8823A;--mute:#77716a;--line:rgba(20,19,16,.14);--pad:clamp(16px,3.4vw,48px)}
+:root{--bone:#ECEBE5;--ink:#141310;--accent:#141310;--mute:#77716a;--line:rgba(20,19,16,.14);--pad:clamp(16px,3.4vw,48px)}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{background:var(--bone);color:var(--ink);font:400 17px/1.55 'Inter Tight',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -20,7 +20,7 @@ a{color:inherit;text-decoration:none}
 img,video{display:block;width:100%}
 .mono{font:500 11px/1.4 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase}
 .d{font-family:Anton,Impact,sans-serif;text-transform:uppercase;line-height:.88;letter-spacing:-.005em}
-.it{font-family:'DM Serif Display',Georgia,serif;font-style:italic;letter-spacing:-.01em}
+.it{font-family:'Inter Tight',sans-serif;font-weight:500;font-style:normal;letter-spacing:-.035em}
 .pad{padding-left:var(--pad);padding-right:var(--pad)}
 
 /* loader */
@@ -39,7 +39,7 @@ nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:spac
 nav .links{display:flex;gap:clamp(14px,2.2vw,30px)}
 nav a{position:relative}
 nav a:hover{opacity:.55}
-.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#3ee07a;margin-right:7px;vertical-align:1px}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:currentColor;margin-right:7px;vertical-align:1px}
 
 /* hero */
 .hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding-top:110px}
@@ -63,7 +63,7 @@ section{padding-top:clamp(80px,11vw,160px)}
 .index .cat{text-align:right;color:var(--mute)}
 .index .yr{text-align:right}
 .index .thumb{display:none}
-@media(hover:hover){.index a:hover{padding-left:24px;color:var(--accent)}.index a:hover .cat{color:var(--ink)}}
+@media(hover:hover){.index a:hover{padding-left:24px;opacity:.55}.index a:hover .cat{color:var(--ink)}}
 #peek{position:fixed;z-index:40;width:min(30vw,420px);aspect-ratio:808/632;border-radius:10px;overflow:hidden;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.85) rotate(-3deg);transition:opacity .3s,transform .4s cubic-bezier(.2,.7,.2,1);box-shadow:0 30px 60px rgba(0,0,0,.25)}
 #peek.on{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-3deg)}
 #peek img,#peek video{height:100%;object-fit:cover}
@@ -72,7 +72,7 @@ section{padding-top:clamp(80px,11vw,160px)}
 .sub .index .name{font-size:clamp(30px,4.2vw,64px)}
 
 /* dark band: music + books */
-.band{background:var(--ink);color:var(--bone);margin-top:clamp(80px,11vw,160px);padding-bottom:clamp(80px,10vw,140px);border-radius:28px 28px 0 0}
+.band{--accent:#ECEBE5;background:var(--ink);color:var(--bone);margin-top:clamp(80px,11vw,160px);padding-bottom:clamp(80px,10vw,140px);border-radius:28px 28px 0 0}
 .band .sh{border-color:rgba(236,235,229,.16)}
 .cols{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(16px,2.2vw,32px);margin-top:32px}
 .yt{grid-column:span 7;display:block}
@@ -89,14 +89,14 @@ section{padding-top:clamp(80px,11vw,160px)}
 .book .m img{height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
 .book:hover .m img{transform:scale(1.03)}
 .buy{display:inline-flex;align-items:center;gap:10px;margin-top:16px;background:var(--accent);color:var(--ink);padding:12px 18px;border-radius:999px;font:600 15px 'Inter Tight'}
-.buy:hover{background:var(--bone)}
+.buy:hover{opacity:.8}
 .buy small{font:500 11px 'JetBrains Mono';letter-spacing:.08em;text-transform:uppercase;opacity:.7}
 
 /* about */
 .about .cols{align-items:start}
 .about img{grid-column:span 4;border-radius:12px}
 .about .tx{grid-column:6/span 7}
-.about .lede{font:400 clamp(26px,3vw,44px)/1.15 'DM Serif Display';margin-bottom:26px}
+.about .lede{font:500 clamp(26px,3vw,44px)/1.12 'Inter Tight';letter-spacing:-.03em;margin-bottom:26px}
 .list{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;margin-top:30px}
 .list div{border-top:1px solid var(--line);padding:12px 0}
 
@@ -155,7 +155,7 @@ section{padding-top:clamp(80px,11vw,160px)}
     <div><div class="v">265</div><p>Posts delivered for Unique Kitchen.</p></div>
     <div><div class="v">5</div><p>Clients from Dhaka to Poland: StartDaily, Gung-Ho Films, CAMS, Unique Kitchen and the Voicingers jazz festival.</p></div>
   </div>
-  <div class="sh reveal" style="margin-top:clamp(60px,8vw,110px)"><h2 class="d">How I <span class="it" style="text-transform:none">work</span></h2><span class="mono">Clear steps, no surprises</span></div>
+  <div class="sh reveal" style="margin-top:clamp(60px,8vw,110px)"><h2 class="d">How I <span class="it" style="text-transform:none;font-weight:400;color:var(--mute)">work</span></h2><span class="mono">Clear steps, no surprises</span></div>
   <div class="how reveal">
     <div><span class="mono">01</span><b>Talk</b><p>A short call about your brand, goals and budget. Free.</p></div>
     <div><span class="mono">02</span><b>Direction</b><p>A moodboard and plan you approve before anything is made.</p></div>
@@ -165,7 +165,7 @@ section{padding-top:clamp(80px,11vw,160px)}
 </section>
 
 <section id="work" class="pad">
-  <div class="sh reveal"><h2 class="d">Selected <span class="it" style="text-transform:none">work</span></h2><span class="mono">Real clients · 2023–2026</span></div>
+  <div class="sh reveal"><h2 class="d">Selected <span class="it" style="text-transform:none;font-weight:400;color:var(--mute)">work</span></h2><span class="mono">Real clients · 2023–2026</span></div>
   <ul class="index">
     <li><a href="https://www.behance.net/gallery/258135381/StartDaily-Brand-Identity-AI-Native-Design-System" target="_blank" rel="noopener" data-img="startdaily.jpg"><span class="mono n">01</span><span class="name">StartDaily</span><span class="mono cat">Brand revamp · Reels · AI Daily</span><span class="mono yr">2026</span><span class="thumb"><img src="startdaily.jpg" alt="" loading="lazy"></span></a></li>
     <li><a href="https://voicingers.com/" target="_blank" rel="noopener" data-img="voicingers.jpg"><span class="mono n">02</span><span class="name">Voicingers</span><span class="mono cat">Festival website · Poland</span><span class="mono yr">2026</span><span class="thumb"><img src="voicingers.jpg" alt="" loading="lazy"></span></a></li>
@@ -192,7 +192,7 @@ section{padding-top:clamp(80px,11vw,160px)}
 </section>
 
 <div class="band" id="music"><section class="pad">
-  <div class="sh reveal"><h2 class="d">Music <span class="it" style="text-transform:none">first</span></h2><span class="mono">Why music videos feel like home</span></div>
+  <div class="sh reveal"><h2 class="d">Music <span class="it" style="text-transform:none;font-weight:400;color:var(--mute)">first</span></h2><span class="mono">Why music videos feel like home</span></div>
   <div class="cols">
     <a class="yt reveal" href="https://www.youtube.com/watch?v=fd5Ib6Klyyc" target="_blank" rel="noopener"><div class="m"><img src="protidhaape.jpg" alt="Proti Dhaape lyric video" loading="lazy"><span class="mono">▶ 23K views</span></div><h3>Proti Dhaape</h3><p>My own song with Sarswata, and the official lyric video I made for it.</p></a>
     <div class="facts reveal">
@@ -202,7 +202,7 @@ section{padding-top:clamp(80px,11vw,160px)}
     </div>
   </div>
 
-  <div class="sh reveal" id="books" style="margin-top:clamp(70px,9vw,130px)"><h2 class="d">Books <span class="it" style="text-transform:none">I wrote</span></h2><span class="mono">Written, designed & typeset by me · PDF, delivered on WhatsApp</span></div>
+  <div class="sh reveal" id="books" style="margin-top:clamp(70px,9vw,130px)"><h2 class="d">Books <span class="it" style="text-transform:none;font-weight:400;color:var(--mute)">I wrote</span></h2><span class="mono">Written, designed & typeset by me · PDF, delivered on WhatsApp</span></div>
   <div class="cols">
     <div class="book reveal"><div class="m"><img src="book-gig.jpg" alt="The Gig Book cover" loading="lazy"></div><h3>The Gig Book</h3><p>Seven gig-ready tones, 51 song charts and every chord, scale and inversion, built on a beginner Strat and one multi-effects unit. 105 pages.</p><a class="buy" href="https://wa.me/8801552483069?text=Hi%20Faiyaz%2C%20I%27d%20like%20to%20buy%20The%20Gig%20Book%20(PDF)." target="_blank" rel="noopener">Buy the PDF · ৳1,500 <small>bKash · Nagad</small></a></div>
     <div class="book reveal"><div class="m"><img src="book-guitar.jpg" alt="The Guitar Book cover" loading="lazy"></div><h3>The Guitar Book</h3><p>From your first chord to the first-call session: practice, technique, funk, pop, jazz, R&B and soul, with a full theory encyclopedia. 111 pages.</p><a class="buy" href="https://wa.me/8801552483069?text=Hi%20Faiyaz%2C%20I%27d%20like%20to%20buy%20The%20Guitar%20Book%20(PDF)." target="_blank" rel="noopener">Buy the PDF · ৳1,500 <small>bKash · Nagad</small></a></div>
