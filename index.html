@@ -5,11 +5,19 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Faiyaz Shariar — Design & Video, Dhaka</title>
 <meta name="description" content="Faiyaz Shariar is a designer and video maker in Dhaka. Brand identities, social content and AI-made video. StartDaily, Gung-Ho Films, CAMS, Cardboard Sleeves.">
-<meta property="og:title" content="Faiyaz Shariar — Design & Video, Dhaka">
+<link rel="canonical" href="https://faiyazshariardehan.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://faiyazshariardehan.github.io/">
+<meta property="og:title" content="Faiyaz Shariar — Design &amp; Video, Dhaka">
 <meta property="og:description" content="Brand identities, social content and AI-made video for brands that want to look like one brand.">
-<meta property="og:image" content="startdaily.jpg">
+<meta property="og:image" content="https://faiyazshariardehan.github.io/startdaily.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141310">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%23141310%22/%3E%3Ctext x=%2232%22 y=%2246%22 font-family=%22Arial,sans-serif%22 font-weight=%22700%22 font-size=%2238%22 text-anchor=%22middle%22 fill=%22%23ECEBE5%22%3EF.%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>try{if(sessionStorage.getItem('fs-intro'))document.documentElement.classList.add('seen')}catch(e){}</script>
+<noscript><style>#loader,#curtain{display:none!important}body.lock{overflow:auto!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
 <style>
 :root{--bone:#ECEBE5;--ink:#141310;--accent:#141310;--mute:#77716a;--line:rgba(20,19,16,.14);--pad:clamp(16px,3.4vw,48px)}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -39,6 +47,7 @@ nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:spac
 nav .links{display:flex;gap:clamp(14px,2.2vw,30px)}
 nav a{position:relative}
 nav a:hover{opacity:.55}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
 .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:currentColor;margin-right:7px;vertical-align:1px}
 
 /* hero */
@@ -126,6 +135,11 @@ section{padding-top:clamp(80px,11vw,160px)}
  nav .links .hide{display:none}
 }
 @media(prefers-reduced-motion:reduce){#loader,#curtain{display:none}.reveal{opacity:1;transform:none}}
+.seen #loader,.seen #curtain{display:none}.seen body.lock{overflow:auto}
+.cta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:30px}
+.cta .buy{margin-top:0}.cta .pri{background:var(--ink);color:var(--bone)}.cta .sec{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.trust a.v{display:inline-block;border-bottom:2px solid currentColor}
+.trust a.v:hover{opacity:.6}
 .svt{font:700 clamp(26px,3vw,40px)/1 'Inter Tight';letter-spacing:-.035em}.svl{max-width:620px;margin-top:22px;font-size:16px;line-height:1.5;color:#55504a}
 .svc{display:grid;grid-template-columns:repeat(4,1fr);gap:0 28px;margin-top:28px}
 .sgh{padding:0 0 12px;border-bottom:1px solid var(--ink)}
@@ -140,17 +154,18 @@ section{padding-top:clamp(80px,11vw,160px)}
 </head>
 <body class="lock">
 
-<div id="loader"><div class="mark"><div class="d">Faiyaz.</div><div class="it" id="scr">Shariar</div></div><div class="num mono" id="num">000</div></div>
+<div id="loader" aria-hidden="true"><div class="mark"><div class="d">Faiyaz.</div><div class="it" id="scr">Shariar</div></div><div class="num mono" id="num">000</div></div>
 <div id="curtain"></div>
-<div id="peek"></div>
+<div id="peek" aria-hidden="true"></div>
 
-<nav><a href="#top" class="mono">Faiyaz Shariar©</a><div class="links mono"><a href="#work">Work</a><a href="#music" class="hide">Music</a><a href="music.html" class="hide">Books</a><a href="faiyaz-shariar-dehan-cv.pdf" target="_blank" rel="noopener" class="hide">CV</a><a href="#contact"><span class="dot"></span>Available</a></div></nav>
+<nav><a href="#top" class="mono">Faiyaz Shariar©</a><div class="links mono"><a href="#work">Work</a><a href="services.html">Services</a><a href="#music" class="hide">Music</a><a href="music.html#books" class="hide">Books</a><a href="faiyaz-shariar-dehan-cv.pdf" target="_blank" rel="noopener" class="hide">CV</a><a href="#contact"><span class="dot"></span>Hire me</a></div></nav>
 
 <header class="hero pad" id="top">
   <span class="mono">Designer & video maker · Dhaka</span>
   <h1 class="d" style="margin-top:14px">Faiyaz.</h1>
   <div class="it">brands that look like one brand.</div>
   <p class="lead">Brand identities, social content and AI-made video. Creative Lead at StartDaily. Guitarist in Cardboard Sleeves. Final-year student who already ships real work.</p>
+  <div class="cta"><a class="buy pri" href="#work">See the work ↓</a><a class="buy sec" href="services.html">Services &amp; budgets →</a></div>
 </header>
 
 <div class="reel-wrap"><div class="reel" id="reel">
@@ -158,11 +173,12 @@ section{padding-top:clamp(80px,11vw,160px)}
   <span class="lab mono">▶ Website hero video · Gung-Ho Films</span>
 </div></div>
 
+<main>
 <section class="pad" id="why" style="padding-top:0">
   <div class="trust reveal">
-    <div><div class="v">10K</div><p>Followers grown on a food page, every video shot and edited by me.</p></div>
-    <div><div class="v">23K</div><p>Views on my lyric video, Proti Dhaape.</p></div>
-    <div><div class="v">265</div><p>Posts delivered for Unique Kitchen.</p></div>
+    <div><a class="v" href="https://www.facebook.com/profile.php?id=61578135689386" target="_blank" rel="noopener" title="See the page">10K</a><p>Followers grown on a food page, every video shot and edited by me.</p></div>
+    <div><a class="v" href="https://www.youtube.com/watch?v=fd5Ib6Klyyc" target="_blank" rel="noopener" title="Watch on YouTube">23K</a><p>Views on my lyric video, Proti Dhaape.</p></div>
+    <div><a class="v" href="https://www.behance.net/gallery/259173335/Unique-Kitchen-Social-Media-System-AI-Art-Direction" target="_blank" rel="noopener" title="See the case study">265</a><p>Posts delivered for Unique Kitchen.</p></div>
     <div><div class="v">5</div><p>Clients from Dhaka to Poland: StartDaily, Gung-Ho Films, CAMS, Unique Kitchen and the Voicingers jazz festival.</p></div>
   </div>
   <div class="sh reveal" style="margin-top:clamp(60px,8vw,110px)"><h2 class="d">How I <span class="it" style="text-transform:none;font-weight:400;color:var(--mute)">work</span></h2><span class="mono">Clear steps, no surprises</span></div>
@@ -175,16 +191,16 @@ section{padding-top:clamp(80px,11vw,160px)}
 </section>
 
 <section id="work" class="pad">
-  <div class="sh reveal"><h2 class="d">Selected <span class="it" style="text-transform:none;font-weight:400;color:var(--mute)">work</span></h2><span class="mono">Real clients · 2023–2026</span></div>
+  <div class="sh reveal"><h2 class="d">Selected <span class="it" style="text-transform:none;font-weight:400;color:var(--mute)">work</span></h2><span class="mono">Clients &amp; own work · 2023–2026</span></div>
   <ul class="index">
     <li><a href="https://www.behance.net/gallery/258135381/StartDaily-Brand-Identity-AI-Native-Design-System" target="_blank" rel="noopener" data-img="startdaily.jpg"><span class="mono n">01</span><span class="name">StartDaily</span><span class="mono cat">Brand revamp · Reels · AI Daily</span><span class="mono yr">2026</span><span class="thumb"><img src="startdaily.jpg" alt="" loading="lazy"></span></a></li>
     <li><a href="https://voicingers.com/" target="_blank" rel="noopener" data-img="voicingers.jpg"><span class="mono n">02</span><span class="name">Voicingers</span><span class="mono cat">Festival website · Poland</span><span class="mono yr">2026</span><span class="thumb"><img src="voicingers.jpg" alt="" loading="lazy"></span></a></li>
     <li><a href="https://www.behance.net/gallery/258134677/Gung-Ho-Films-Brand-Identity-Key-Art-System" target="_blank" rel="noopener" data-video="gungho-hero.mp4"><span class="mono n">03</span><span class="name">Gung-Ho Films</span><span class="mono cat">Revamp · Website hero video</span><span class="mono yr">2026</span><span class="thumb"><img src="gungho.jpg" alt="" loading="lazy"></span></a></li>
     <li><a href="https://www.behance.net/gallery/259182887/Music-Videos-with-Continuity-Claude-Higgsfield" target="_blank" rel="noopener" data-img="gray.jpg"><span class="mono n">04</span><span class="name">Gray</span><span class="mono cat">Song &amp; video · sung, produced &amp; made by me</span><span class="mono yr">2026</span><span class="thumb"><img src="gray.jpg" alt="" loading="lazy"></span></a></li>
-    <li><a href="#work" data-ty="CAMS<br>explainer" data-bg="#14233d"><span class="mono n">05</span><span class="name">CAMS</span><span class="mono cat">SaaS explainer · 4K60</span><span class="mono yr">2026</span></a></li>
+    <li><a href="mailto:faiyazshariardehan@gmail.com?subject=CAMS%20explainer%20%E2%80%94%20can%20I%20see%20it%3F" data-ty="CAMS<br>explainer" data-bg="#14233d"><span class="mono n">05</span><span class="name">CAMS</span><span class="mono cat">SaaS explainer · 4K60 · Ask to see</span><span class="mono yr">2026</span></a></li>
     <li><a href="https://uniquekitchenbd.com" target="_blank" rel="noopener" data-img="uk-site.jpg"><span class="mono n">06</span><span class="name">Unique Kitchen</span><span class="mono cat">Website revamp · E-commerce</span><span class="mono yr">2026</span><span class="thumb"><img src="uk-site.jpg" alt="" loading="lazy"></span></a></li>
     <li><a href="https://www.behance.net/gallery/259173335/Unique-Kitchen-Social-Media-System-AI-Art-Direction" target="_blank" rel="noopener" data-img="uniquekitchen.jpg"><span class="mono n">07</span><span class="name">Unique Kitchen</span><span class="mono cat">Social system · 265 posts</span><span class="mono yr">2026</span><span class="thumb"><img src="uniquekitchen.jpg" alt="" loading="lazy"></span></a></li>
-    <li><a href="https://www.facebook.com/profile.php?id=61578135689386" target="_blank" rel="noopener" data-ty="10K<br>followers" data-bg="#7a3b1d"><span class="mono n">08</span><span class="name">Kanak'er Ranna Banna</span><span class="mono cat">Shot & edited · where I started</span><span class="mono yr">2025</span></a></li>
+    <li><a href="https://www.facebook.com/profile.php?id=61578135689386" target="_blank" rel="noopener" data-ty="10K<br>followers" data-bg="#7a3b1d"><span class="mono n">08</span><span class="name">Kanak'er Ranna Banna</span><span class="mono cat">Food page · shot &amp; edited · 10K followers</span><span class="mono yr">2025</span></a></li>
     <li><a href="https://www.youtube.com/watch?v=fd5Ib6Klyyc" target="_blank" rel="noopener" data-img="protidhaape.jpg"><span class="mono n">09</span><span class="name">Proti Dhaape</span><span class="mono cat">My song · lyric video · 23K views</span><span class="mono yr">2023</span><span class="thumb"><img src="protidhaape.jpg" alt="" loading="lazy"></span></a></li>
   </ul>
 
@@ -196,7 +212,7 @@ section{padding-top:clamp(80px,11vw,160px)}
       <li><a href="https://www.behance.net/gallery/259187197/GEVE-The-Long-Way-Home" target="_blank" rel="noopener" data-img="geve.jpg"><span class="mono n">12</span><span class="name">GEVE</span><span class="mono cat">Film-still campaign</span><span class="mono yr">2026</span><span class="thumb"><img src="geve.jpg" alt="" loading="lazy"></span></a></li>
       <li><a href="https://www.behance.net/gallery/259186837/Tabka-Coffee-Brand-System-Website-Concept" target="_blank" rel="noopener" data-img="tabka.jpg"><span class="mono n">13</span><span class="name">Tabka Coffee</span><span class="mono cat">Brand system & site</span><span class="mono yr">2026</span><span class="thumb"><img src="tabka.jpg" alt="" loading="lazy"></span></a></li>
       <li><a href="https://www.behance.net/gallery/259187261/Brewmate-UAE-Launch-System-Concept" target="_blank" rel="noopener" data-img="brewmate.jpg"><span class="mono n">14</span><span class="name">Brewmate</span><span class="mono cat">Launch system · UAE</span><span class="mono yr">2026</span><span class="thumb"><img src="brewmate.jpg" alt="" loading="lazy"></span></a></li>
-      <li><a href="https://www.behance.net/gallery/259186749" target="_blank" rel="noopener" data-img="malika.jpg"><span class="mono n">15</span><span class="name">Malika Herbal</span><span class="mono cat">Packaging refresh</span><span class="mono yr">2026</span><span class="thumb"><img src="malika.jpg" alt="" loading="lazy"></span></a></li>
+      <li><a href="https://www.behance.net/gallery/259186749/Malika-Herbal-Brand-Refresh-Concept" target="_blank" rel="noopener" data-img="malika.jpg"><span class="mono n">15</span><span class="name">Malika Herbal</span><span class="mono cat">Packaging refresh</span><span class="mono yr">2026</span><span class="thumb"><img src="malika.jpg" alt="" loading="lazy"></span></a></li>
     </ul>
   </div>
 </section>
@@ -232,6 +248,7 @@ section{padding-top:clamp(80px,11vw,160px)}
     </div>
   </div>
 </section>
+</main>
 
 <footer class="contact" id="contact">
   <span class="mono">Got a brand that should look like one?</span>
@@ -253,7 +270,8 @@ section{padding-top:clamp(80px,11vw,160px)}
   function scramble(to){let f=0;const t=setInterval(()=>{f++;S.textContent=to.split('').map((c,i)=>i<f/2?c:chars[Math.random()*26|0]).join('');if(f>to.length*2){clearInterval(t);S.textContent=to}},28)}
   const sw=setInterval(()=>{w=(w+1)%words.length;scramble(words[w])},420);
   let n=0;const ct=setInterval(()=>{n=Math.min(100,n+Math.ceil(Math.random()*7));N.textContent=String(n).padStart(3,'0');if(n>=100){clearInterval(ct);clearInterval(sw);S.textContent='Shariar';L.classList.add('dark');setTimeout(()=>{L.style.display='none';C.classList.add('up');document.body.classList.remove('lock')},450)}},55);
-  if(matchMedia('(prefers-reduced-motion: reduce)').matches){L.remove();C.remove();document.body.classList.remove('lock')}
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||document.documentElement.classList.contains('seen')){clearInterval(sw);clearInterval(ct);L.remove();C.remove();document.body.classList.remove('lock')}
+  try{sessionStorage.setItem('fs-intro','1')}catch(e){}
 
   // reel grows as you scroll
   const R=document.getElementById('reel');
